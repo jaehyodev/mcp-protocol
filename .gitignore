@@ -1,0 +1,30 @@
+# Root gitignore
+
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/.cache/
+frontend/npm_packages/
+
+# Backend
+backend/__pycache__/
+backend/*.py[cod]
+backend/.venv/
+backend/.uv/
+backend/uv.lock
+backend/*.egg-info/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
